@@ -14,7 +14,7 @@ import org.lapaloma.eedd.esa.vo.CuerpoCeleste;
  * @date 29 enero 2026
  */
 
-public class AppPrincipalAgenciaESA {
+public class AppPrincipalAgenciaESA {  // Modificado por AEZ en rama isidoronm
 
     /**
      * @param args
